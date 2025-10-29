@@ -1,0 +1,10 @@
+Microsoft.EntityFrameworkCore.SqlServer
+Microsoft.EntityFrameworkCore.Tools
+serilog
+serilog.sinks.console
+serilog.sinks.file
+coverlet.collector
+xunit
+xunit.runner.visualstudio
+Microsoft.NET.Test.Sdk
+Moq
