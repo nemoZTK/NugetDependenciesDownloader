@@ -12,6 +12,8 @@
 #NOTA BENE: assicurarsi di eseguire lo script nella cartella del progetto .NET dove si desidera installare i pacchetti
 
 
+#TODO: accorgersi da solo se nella cartella c'è un .cproj, se non c'è chiedere la cartella dove è situato e far cd :)
+
 #=============================funzione per leggere tutti i profili disponibili e restituirli come array===================
 function Get-Profiles {
     $files = Get-ChildItem -Path "profiles" -Filter "*.txt"
